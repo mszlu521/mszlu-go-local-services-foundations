@@ -1,0 +1,7 @@
+.git
+data
+secrets
+bin
+*.exe
+*.log
+.env

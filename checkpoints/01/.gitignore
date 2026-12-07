@@ -1,0 +1,8 @@
+/data/
+/secrets/
+/bin/
+*.log
+*.exe
+.env
+note-input.txt
+note-backup.txt
